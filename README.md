@@ -15,8 +15,7 @@
 <p align="center">
   <a href="https://zipprr.com/bolt-clone/"><strong>View Product</strong></a> ·
   <a href="https://zipprr.com/schedule-free-demo/"><strong>Book a Free Demo</strong></a> ·
-  <a href="https://wa.me/919789308131"><strong>WhatsApp</strong></a> ·
-  <a href="https://monacgo.github.io/zipprr-bolt-clone/"><strong>Overview Site</strong></a>
+  <a href="https://wa.me/919789308131"><strong>WhatsApp</strong></a>
 </p>
 
 ---
